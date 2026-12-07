@@ -1,0 +1,8 @@
+# Exclude large textbook PDFs (>100 MB exceeds GitHub limit) and archive
+books/*.pdf
+*.zip
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.tmp

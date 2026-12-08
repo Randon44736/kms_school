@@ -13,6 +13,7 @@ Study notes, syllabus index, C language basics, and classroom-ready 30-minute de
 - [`notes/05-ongoing-future-notes.md`](notes/05-ongoing-future-notes.md) — Ongoing section for future topics (Principal interview Q&A, Std 11/12 topics, lab practicals).
 - [`notes/06-c-coding-practice-log.md`](notes/06-c-coding-practice-log.md) — Step-by-step C coding practice log (Hello World, variables/`%d`, `++`, arithmetic & compound assignment, and current checkpoint).
 - [`notes/07-claude-demo-prep-additions.md`](notes/07-claude-demo-prep-additions.md) — Rehearsal anchor method, malware family, Mail Merge (Std 9 Ch. 8) notes, and `for` loop mental model.
+- [`notes/08-claude-exact-transcript.md`](notes/08-claude-exact-transcript.md) — Exact copy-to-copy transcript of the 32-message Claude session.
 - [`books/README.md`](books/README.md) — Lists the expected local GSEB textbook PDF filenames.
 
 > **Note on `books/`:** The large textbook PDFs in `books/` (50 MB – 151 MB) and `kms_school.zip` are excluded via `.gitignore` because GitHub rejects files larger than 100 MB. Keep the PDFs locally in `books/`.

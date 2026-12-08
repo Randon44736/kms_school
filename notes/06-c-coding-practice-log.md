@@ -81,6 +81,48 @@ int main()
 
 ---
 
-## Current Checkpoint (Where We Left Off)
-- **Active Exercise:** Write one line of code that subtracts `3` from `marks` using the compound assignment shortcut (`-=`).
-- **Next Lesson After This:** `for` loop (`for(count = 0; count < 5; count++)`) and tracing it line by line.
+## 5. `for` Loop, Printing Numbers & `scanf` (Continued in Antigravity)
+
+### A. Printing Fixed Text & Numbers
+```c
+#include<stdio.h>
+int main()
+{
+    int count;
+    for(count = 1; count <= 10; count++)
+    {
+        printf("%d\n", count);
+    }
+    return 0;
+}
+```
+- **3 parts inside `for(Start; Condition; Step)`:** separated by **`;` semicolons** (never commas `,`), and **no trailing `;`** after `for(...)`.
+- **Stopping rule:** `count < 3` prints `0, 1, 2` (3 times) and stops the moment `count == 3` because `3 < 3` is False.
+
+### B. Interactive `scanf` + `for` Loop (Why `n` and `count` Are Separate)
+```c
+#include <stdio.h>
+int main()
+{
+    int n, count;
+    printf("Enter the number ");
+    scanf("%d", &n);
+
+    for(count = 1; count <= n; count++)
+    {
+        printf("Hitendrasinh %d\n", count);
+    }
+    return 0;
+}
+```
+- **`n`** holds the fixed target typed by the user; **`count`** moves `1..n` each round.
+- **`scanf("%d", &n);` rules:** always use `&n`, and **never** put `\n` inside `scanf`.
+
+### C. Multiplication Table (Multiple `%d` Placeholders)
+- `printf("%d x %d = %d\n", n, count, n * count);` fills the 3 `%d` blanks in exact left-to-right order.
+
+---
+
+## Current Checkpoint (Synced with `notes/09-c-sync-handoff-claude-antigravity.md`)
+- **Active Exercise:** Write a complete C program from memory that reads `n` via `scanf`, loops `count = 1` to `5` (`count <= 5`), and prints the multiplication table of `n` up to `5`.
+- **Next Lessons After This:** `%` even/odd + `if-else` inside loops → `while` / `do...while` → 1D Arrays with loops.

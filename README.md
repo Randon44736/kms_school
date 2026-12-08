@@ -11,6 +11,9 @@ Study notes, syllabus index, C language basics, and classroom-ready 30-minute de
 - [`notes/03-std9-demo-scripts.md`](notes/03-std9-demo-scripts.md) — Complete 30-minute demo scripts for **Std 9 Easy (Ch. 11: Computer Security)**, **Std 9 Hard (Ch. 2: Binary & Storage)**, plus quick backups (Ch. 1 & Ch. 10).
 - [`notes/04-std10-demo-scripts.md`](notes/04-std10-demo-scripts.md) — Complete 30-minute demo scripts for **Std 10 Easy (Ch. 15: Arrays)**, **Std 10 Hard (Ch. 14: `for` Loop)**, plus quick backups (Ch. 1 HTML, Ch. 9 Flowcharts, Ch. 16 Functions).
 - [`notes/05-ongoing-future-notes.md`](notes/05-ongoing-future-notes.md) — Ongoing section for future topics (Principal interview Q&A, Std 11/12 topics, lab practicals).
+- [`notes/06-c-coding-practice-log.md`](notes/06-c-coding-practice-log.md) — Step-by-step C coding practice log (Hello World, variables/`%d`, `++`, arithmetic & compound assignment, and current checkpoint).
+- [`notes/07-claude-demo-prep-additions.md`](notes/07-claude-demo-prep-additions.md) — Rehearsal anchor method, malware family, Mail Merge (Std 9 Ch. 8) notes, and `for` loop mental model.
+- [`books/README.md`](books/README.md) — Lists the expected local GSEB textbook PDF filenames.
 
 > **Note on `books/`:** The large textbook PDFs in `books/` (50 MB – 151 MB) and `kms_school.zip` are excluded via `.gitignore` because GitHub rejects files larger than 100 MB. Keep the PDFs locally in `books/`.
 
